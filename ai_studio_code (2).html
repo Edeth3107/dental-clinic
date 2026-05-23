@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Dental Clinic | R.K. Puram, New Delhi</title>
+    
+    <!-- SEO Tags -->
+    <meta name="description" content="Advanced dental care in R.K. Puram, New Delhi. Specialist in Painless RCT, Dental Implants, and Braces. Book your appointment today.">
+    
+    <!-- Google Fonts: Poppins (Titles) & Inter (Body) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS for Modern Styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        medicalTeal: '#008080',
+                        deepNavy: '#002147',
+                        brushedGold: '#D4AF37',
+                        softGray: '#F9FBFC',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Poppins', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Modern Hero Background */
+        .hero-bg {
+            background: linear-gradient(rgba(0, 33, 71, 0.8), rgba(0, 33, 71, 0.7)), url('https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&q=80&w=2070');
+            background-size: cover;
+            background-position: center;
+        }
+
+        /* Smooth Scrolling */
+        html { scroll-behavior: smooth; }
+
+        /* Floating WhatsApp Button */
+        .whatsapp-btn {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            background-color: #25D366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+            z-index: 1000;
+            transition: transform 0.3s ease;
+        }
+        .whatsapp-btn:hover { transform: scale(1.1); }
+    </style>
+</head>
+<body class="bg-white text-slate-900">
+
+    <!-- Top Info Bar -->
+    <div class="bg-deepNavy text-white py-2 px-4 hidden lg:block border-b border-white/10">
+        <div class="container mx-auto flex justify-between items-center text-sm">
+            <span><i class="fas fa-map-marker-alt text-brushedGold mr-2"></i> 1-C, Vivekanand Market, Sector 1, R.K. Puram, New Delhi</span>
+            <div class="flex gap-6">
+                <a href="tel:+919599337764" class="hover:text-brushedGold transition"><i class="fas fa-phone-alt text-brushedGold mr-2"></i> +91 95993 37764</a>
+                <span><i class="fas fa-clock text-brushedGold mr-2"></i> Mon-Sat: 10AM - 8PM</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur-md shadow-sm border-b">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="bg-medicalTeal p-2 rounded-lg text-white">
+                    <i class="fas fa-tooth text-2xl"></i>
+                </div>
+                <div>
+                    <h1 class="text-xl font-heading font-bold text-deepNavy leading-none">PREMIUM DENTAL</h1>
+                    <p class="text-[10px] uppercase tracking-widest text-medicalTeal font-bold">R.K. Puram, New Delhi</p>
+                </div>
+            </div>
+            
+            <div class="hidden md:flex gap-8 font-medium text-sm text-deepNavy">
+                <a href="#specialities" class="hover:text-medicalTeal transition">Treatments</a>
+                <a href="#why-us" class="hover:text-medicalTeal transition">Why Us</a>
+                <a href="#contact" class="hover:text-medicalTeal transition">Contact</a>
+            </div>
+
+            <a href="tel:+919599337764" class="bg-medicalTeal text-white px-5 py-2.5 rounded-full font-bold text-sm shadow-lg hover:bg-opacity-90 transition">
+                Book Appointment
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-bg min-h-[75vh] flex items-center text-white px-4">
+        <div class="container mx-auto">
+            <div class="max-w-3xl">
+                <span class="bg-brushedGold/20 text-brushedGold border border-brushedGold/50 px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest mb-6 inline-block">
+                    Top-Rated Care in South Delhi
+                </span>
+                <h2 class="text-4xl md:text-6xl font-heading font-bold mb-6 leading-tight">
+                    Advanced & <span class="text-medicalTeal">Painless</span> Dental Solutions
+                </h2>
+                <p class="text-lg md:text-xl text-slate-200 mb-10 max-w-xl">
+                    Experience world-class dental care in a sterile, luxury environment. We use modern technology to give you the perfect smile you deserve.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="tel:+919599337764" class="bg-medicalTeal px-8 py-4 rounded-xl font-bold text-center hover:bg-white hover:text-medicalTeal transition shadow-xl">
+                        Call Now: +91 95993 37764
+                    </a>
+                    <a href="#contact" class="bg-white/10 backdrop-blur-md border border-white/30 px-8 py-4 rounded-xl font-bold text-center hover:bg-white/20 transition">
+                        View Clinic Location
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specialties Section -->
+    <section id="specialities" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h3 class="text-3xl md:text-4xl font-heading font-bold text-deepNavy mb-4">Our Specialities</h3>
+                <p class="text-slate-500">Comprehensive dental care using the latest technology.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-6">
+                <!-- Service 1 -->
+                <div class="p-6 text-center border rounded-2xl hover:shadow-2xl transition duration-300 group hover:border-medicalTeal">
+                    <div class="w-16 h-16 bg-medicalTeal/10 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:bg-medicalTeal group-hover:text-white transition">
+                        <i class="fas fa-microscope text-2xl"></i>
+                    </div>
+                    <h4 class="font-bold text-deepNavy mb-2">Painless RCT</h4>
+                    <p class="text-xs text-slate-500">Single sitting root canal treatment.</p>
+                </div>
+                <!-- Service 2 -->
+                <div class="p-6 text-center border rounded-2xl hover:shadow-2xl transition duration-300 group hover:border-medicalTeal">
+                    <div class="w-16 h-16 bg-medicalTeal/10 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:bg-medicalTeal group-hover:text-white transition">
+                        <i class="fas fa-teeth text-2xl"></i>
+                    </div>
+                    <h4 class="font-bold text-deepNavy mb-2">Implants</h4>
+                    <p class="text-xs text-slate-500">Permanent solutions for missing teeth.</p>
+                </div>
+                <!-- Service 3 -->
+                <div class="p-6 text-center border rounded-2xl hover:shadow-2xl transition duration-300 group hover:border-medicalTeal">
+                    <div class="w-16 h-16 bg-medicalTeal/10 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:bg-medicalTeal group-hover:text-white transition">
+                        <i class="fas fa-align-center text-2xl"></i>
+                    </div>
+                    <h4 class="font-bold text-deepNavy mb-2">Aligners</h4>
+                    <p class="text-xs text-slate-500">Invisible braces for the perfect smile.</p>
+                </div>
+                <!-- Service 4 -->
+                <div class="p-6 text-center border rounded-2xl hover:shadow-2xl transition duration-300 group hover:border-medicalTeal">
+                    <div class="w-16 h-16 bg-medicalTeal/10 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:bg-medicalTeal group-hover:text-white transition">
+                        <i class="fas fa-sparkles text-2xl"></i>
+                    </div>
+                    <h4 class="font-bold text-deepNavy mb-2">Whitening</h4>
+                    <p class="text-xs text-slate-500">Instant brightness in just 30 minutes.</p>
+                </div>
+                <!-- Service 5 -->
+                <div class="p-6 text-center border rounded-2xl hover:shadow-2xl transition duration-300 group hover:border-medicalTeal">
+                    <div class="w-16 h-16 bg-medicalTeal/10 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:bg-medicalTeal group-hover:text-white transition">
+                        <i class="fas fa-child text-2xl"></i>
+                    </div>
+                    <h4 class="font-bold text-deepNavy mb-2">Pediatric</h4>
+                    <p class="text-xs text-slate-500">Gentle dental care for your children.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="why-us" class="py-20 bg-softGray">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+                <div class="lg:w-1/2">
+                    <h3 class="text-3xl md:text-4xl font-heading font-bold text-deepNavy mb-8">Why R.K. Puram Patients <br><span class="text-medicalTeal">Choose Our Clinic</span></h3>
+                    
+                    <div class="space-y-6">
+                        <div class="flex gap-4">
+                            <i class="fas fa-check-circle text-medicalTeal text-xl"></i>
+                            <div>
+                                <h5 class="font-bold text-deepNavy">100% Sterilized Environment</h5>
+                                <p class="text-sm text-slate-600">We follow international safety protocols for your safety.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <i class="fas fa-check-circle text-medicalTeal text-xl"></i>
+                            <div>
+                                <h5 class="font-bold text-deepNavy">Advanced Technology</h5>
+                                <p class="text-sm text-slate-600">Digital X-rays and LED-lit modern surgical rooms.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <i class="fas fa-check-circle text-medicalTeal text-xl"></i>
+                            <div>
+                                <h5 class="font-bold text-deepNavy">Affordable & Transparent</h5>
+                                <p class="text-sm text-slate-600">No hidden costs. Quality care at the right price.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:w-1/2">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&q=80&w=1000" class="rounded-3xl shadow-2xl" alt="Dental Clinic">
+                        <div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-2xl shadow-xl hidden md:block border">
+                            <p class="text-3xl font-bold text-medicalTeal">15+</p>
+                            <p class="text-xs font-bold text-deepNavy uppercase">Years Experience</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Google Reviews Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="bg-deepNavy rounded-[40px] p-8 md:p-16 text-center text-white relative overflow-hidden">
+                <i class="fas fa-quote-right absolute top-10 right-10 text-9xl opacity-5"></i>
+                <h3 class="text-3xl font-heading font-bold mb-12">Patient Social Proof</h3>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+                    <div class="bg-white/5 p-6 rounded-2xl border border-white/10">
+                        <div class="flex justify-center text-brushedGold mb-4"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="italic text-slate-300 text-sm mb-4">"The best dental experience in South Delhi. Very clean and professional."</p>
+                        <p class="font-bold">- Ramesh K., R.K. Puram</p>
+                    </div>
+                    <div class="bg-white/5 p-6 rounded-2xl border border-white/10">
+                        <div class="flex justify-center text-brushedGold mb-4"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="italic text-slate-300 text-sm mb-4">"My daughter was so comfortable. Excellent pediatric care!"</p>
+                        <p class="font-bold">- Suman V., Munirka</p>
+                    </div>
+                    <div class="bg-white/5 p-6 rounded-2xl border border-white/10">
+                        <div class="flex justify-center text-brushedGold mb-4"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="italic text-slate-300 text-sm mb-4">"Painless RCT. Highly recommended for anyone afraid of dentists."</p>
+                        <p class="font-bold">- Amit P., Vasant Vihar</p>
+                    </div>
+                </div>
+
+                <div class="flex items-center justify-center gap-2">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Google_%22G%22_logo.svg/1024px-Google_%22G%22_logo.svg.png" class="h-6" alt="Google">
+                    <span class="font-bold">4.9/5 Rating on Google Maps</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contact Section -->
+    <footer id="contact" class="bg-softGray pt-20 pb-10">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-12 mb-16">
+                <div>
+                    <h4 class="text-xl font-bold text-deepNavy mb-6 uppercase tracking-wider">Premium Clinic</h4>
+                    <p class="text-slate-600 mb-6">World-class dental healthcare in the heart of R.K. Puram, New Delhi. Dedicated to your smile and hygiene.</p>
+                    <div class="flex gap-4">
+                        <a href="#" class="text-deepNavy hover:text-medicalTeal transition"><i class="fab fa-facebook-f text-xl"></i></a>
+                        <a href="#" class="text-deepNavy hover:text-medicalTeal transition"><i class="fab fa-instagram text-xl"></i></a>
+                        <a href="#" class="text-deepNavy hover:text-medicalTeal transition"><i class="fab fa-google text-xl"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="text-xl font-bold text-deepNavy mb-6 uppercase tracking-wider">Contact Details</h4>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-4">
+                            <i class="fas fa-map-marker-alt text-medicalTeal mt-1"></i>
+                            <span class="text-slate-600">1-C, VIVEKANAND MARKET, West Block 6, Sector 1, R.K. Puram, New Delhi, 110066</span>
+                        </li>
+                        <li class="flex items-center gap-4">
+                            <i class="fas fa-phone-alt text-medicalTeal"></i>
+                            <a href="tel:+919599337764" class="font-bold text-deepNavy hover:text-medicalTeal transition">+91 95993 37764</a>
+                        </li>
+                        <li class="flex items-center gap-4 text-xs font-mono text-medicalTeal">
+                            <i class="fas fa-hashtag"></i>
+                            <span>Plus Code: H58J+7G New Delhi</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="rounded-2xl overflow-hidden h-64 border shadow-inner">
+                    <!-- Google Map Placeholder -->
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3504.04364028054!2d77.1738722!3d28.5684784!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d1d61907e53f1%3A0xc3f1737e3d12d02c!2sSector%201%2C%20RK%20Puram%2C%20New%20Delhi%2C%20Delhi!5e0!3m2!1sen!2sin!4v1710000000000!5m2!1sen!2sin" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+            
+            <div class="text-center pt-10 border-t border-slate-200 text-slate-400 text-xs">
+                &copy; 2024 Premium Dental Clinic R.K. Puram. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/919599337764?text=Hi, I would like to book a dental consultation at your R.K. Puram clinic." class="whatsapp-btn" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+</body>
+</html>
